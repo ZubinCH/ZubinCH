@@ -4,10 +4,10 @@ I'm a new programmer exploring the foundations of programming. I have strong fou
 I will start a double degree in mathematics (honours) and computer science in July 2027, and I'm very interested to learn more about machine learning systems, low level programming, statistical methodology and industry standard tools in networking, cybersecurity, quant finance, data science and scientific computing and modelling.
 
 ### Programming frameworks, languages, and libraries I am familiar with
-**Numerical work, data analysis and visualisation**: python, numpy, sympy, matpotlib, tensorflow, SQL etc.
-**Microcontrollers**: C/C++ for Raspberry Pi and and Arduino UNO systems
-**Front-end web development: HTML, CSS, JavaScript, Bootstrap
-**Back-end web development: Flask, Django, Node.js, PHP
+- **Numerical work, data analysis and visualisation**: python, numpy, sympy, matpotlib, tensorflow, SQL etc.
+- **Microcontrollers**: C/C++ for Raspberry Pi and and Arduino UNO systems
+- **Front-end web development: HTML, CSS, JavaScript, Bootstrap
+- **Back-end web development: Flask, Django, Node.js, PHP
 
 
 
