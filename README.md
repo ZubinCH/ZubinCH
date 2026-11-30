@@ -11,8 +11,6 @@ I will start a double degree in mathematics (honours) and computer science in Ju
 - **Front-end web development: HTML, CSS, JavaScript, Bootstrap
 - **Back-end web development: Flask, Django, Node.js, PHP
 
-<hr>
-
 ## Contacts
 Email: chowdhuryzubin@gmail.com <br>
 [LinkedIn](https://www.linkedin.com/in/zubin-chowdhury-645a03442/)
