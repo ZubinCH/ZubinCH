@@ -1,7 +1,9 @@
 # @ZubinCH
-I'm a new programmer exploring the foundations of programming. I have strong foundations regarding memory management, data structures, algorithms, back-propagation in neural networks, and numerical work involving computation in C. I excel in designing and implementing mathematical systems such as polynomial division algorithms, matrix multiplication, matrix decomposition, and neural network algorithms into computable, numerical code that are scalable and easy to apply in more programs. Auditing Harvard University's CS50X Introduction to Computer Science course has been incredibly helpful in my programming journey through this year for really covering the absolute fundamentals that programming requires. I am attempting to taste a little bit of everything computer systems have to offer and learn about before choosing a field to deeply specialise in.
+I am a new programmer exploring broad facets of programming. I have strong foundations regarding memory management, data structures, algorithms, back-propagation in neural networks, and numerical work involving computation in C. I excel in designing and implementing mathematical systems such as polynomial division algorithms, matrix multiplication, matrix decomposition, and neural network algorithms into computable, numerical code that is scalable and easy to apply in more programs. Auditing Harvard University's CS50X Introduction to Computer Science course has been incredibly helpful in my programming journey through this year for really covering the absolute fundamentals that programming requires. I am attempting to taste a little bit of everything computer systems have to offer and learn about before choosing a field to deeply specialise in.
 
 I will start a double degree in mathematics (honours) and computer science in July 2027, and I'm very interested to learn more about machine learning systems, low level programming, statistical methodology and industry standard tools in networking, cybersecurity, quant finance, data science and scientific computing and modelling.
+
+<hr>
 
 ### Programming frameworks, languages, and libraries I am familiar with
 - **Numerical work, data analysis and visualisation**: python, numpy, sympy, matpotlib, tensorflow, SQL etc.
@@ -9,11 +11,10 @@ I will start a double degree in mathematics (honours) and computer science in Ju
 - **Front-end web development: HTML, CSS, JavaScript, Bootstrap
 - **Back-end web development: Flask, Django, Node.js, PHP
 
-
+<hr>
 
 ## Contacts
-Email: chowdhuryzubin@gmail.com
-
+Email: chowdhuryzubin@gmail.com <br>
 [LinkedIn](https://www.linkedin.com/in/zubin-chowdhury-645a03442/)
 
 
