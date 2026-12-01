@@ -7,7 +7,7 @@ I will start a double degree in mathematics (honours) and computer science in Ju
 
 ### Programming frameworks, languages, and libraries I am familiar with
 | **Field** | **Framework/language/library** |
-| :---  | --: |
+| :---  | :--- |
 | **Data analysis, visualisation, and numerical computations** | python, numpy, sympy, matplotlib, tensorflow, SQL, etc. |
 | **Microcontrollers** | C/C++ for Raspberry Pi and Arduino UNO |
 | **Front-end Web Development** | HTML, CSS, JavaScript, Bootstrap, Jinja |
