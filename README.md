@@ -6,10 +6,16 @@ I will start a double degree in mathematics (honours) and computer science in Ju
 <hr>
 
 ### Programming frameworks, languages, and libraries I am familiar with
-- **Numerical work, data analysis and visualisation**: python, numpy, sympy, matpotlib, tensorflow, SQL etc.
-- **Microcontrollers**: C/C++ for Raspberry Pi and Arduino UNO systems
-- **Front-end web development**: HTML, CSS, JavaScript, Bootstrap
-- **Back-end web development**: Flask, Django, Node.js, PHP
+| **Field** | **Framework/language/library** |
+| :---  | --: |
+| **Data analysis, visualisation, and numerical computations** | python, numpy, sympy, matplotlib, tensorflow, SQL, etc. |
+| **Microcontrollers** | C/C++ for Raspberry Pi and Arduino UNO |
+| **Front-end Web Development** | HTML, CSS, JavaScript, Bootstrap, Jinja |
+| **Backend Web Development** | Flask, Django, Node.js, PHP |
+| **Cybersecurity** | To be learned |
+| **Networking** | To be learned |
+| **Game dev** | To be learned |
+
 
 ## Contacts
 Email: chowdhuryzubin@gmail.com <br>
